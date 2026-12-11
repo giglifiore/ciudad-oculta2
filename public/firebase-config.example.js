@@ -3,12 +3,13 @@
 // Ejemplo: https://ciudad-oculta.vercel.app
 window.CIUDAD_CONFIG = {
   firebase: {
-    apiKey: "REEMPLAZAR_API_KEY",
-    authDomain: "TU-PROYECTO.firebaseapp.com",
-    projectId: "TU-PROYECTO",
-    storageBucket: "TU-PROYECTO.firebasestorage.app",
-    messagingSenderId: "REEMPLAZAR_SENDER_ID",
-    appId: "REEMPLAZAR_APP_ID"
+   apiKey: "AIzaSyAvgGLhk03QbNHgN-v2XNy-9Hkj4a2Qw_A",
+  authDomain: "ciudad-oculta2.firebaseapp.com",
+  projectId: "ciudad-oculta2",
+  storageBucket: "ciudad-oculta2.firebasestorage.app",
+  messagingSenderId: "1095149145247",
+  appId: "1:1095149145247:web:544b7a6d4ba4fa1a1ba6aa",
+  measurementId: "G-YS4XF1M82D"
   },
-  apiBaseUrl: "https://TU-PROYECTO.vercel.app"
+  apiBaseUrl: "https://ciudad-oculta2.vercel.app/"
 };
